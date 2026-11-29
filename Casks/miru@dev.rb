@@ -1,6 +1,6 @@
 cask "miru@dev" do
-  version "0.4.1,202611290021"
-  sha256 "96a9bbfb28851cd6acbb7dd70b100abdc86cf328ebdafbd0cf2d30d658ee196e"
+  version "0.4.1,202611290109"
+  sha256 "7a7c26b45880d189cbafe023a86528f724b78896dfec65604bdd0150d7418971"
 
   url "https://github.com/zacaronii/homebrew-amatsubame/releases/download/dev/Miru-#{version.csv.first}-#{version.csv.second}.zip"
   name "Miru (Dev)"
