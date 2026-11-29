@@ -1,6 +1,6 @@
 cask "kiku@dev" do
-  version "0.4.1,202611290407"
-  sha256 "1cbf4ed89e35381fa9394206fad19b8e7739caeac079cf64eda0deb5896e70d6"
+  version "0.4.1,202611290440"
+  sha256 "ce508f97da071c240329131bcbf580c6c6f504bad04adfc38ae3fb9e7efbd88e"
 
   url "https://github.com/zacaronii/homebrew-amatsubame/releases/download/dev/Kiku-#{version.csv.first}-#{version.csv.second}.zip"
   name "Kiku (Dev)"
