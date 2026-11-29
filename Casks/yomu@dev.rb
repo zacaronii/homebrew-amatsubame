@@ -1,6 +1,6 @@
 cask "yomu@dev" do
-  version "0.4.1,202611290440"
-  sha256 "e0fcbf7b2b8bbaea00236c690dc0d84f66a31dec8acf419a3604230571089df4"
+  version "0.4.1,202611291241"
+  sha256 "2635a71daeea9c6e5854b3aae934f63e06fcd3ece317a9984626e76e674ff85c"
 
   url "https://github.com/zacaronii/homebrew-amatsubame/releases/download/dev/Yomu-#{version.csv.first}-#{version.csv.second}.zip"
   name "Yomu (Dev)"
