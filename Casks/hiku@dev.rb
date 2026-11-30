@@ -1,6 +1,6 @@
 cask "hiku@dev" do
-  version "0.4.1,202611291241"
-  sha256 "7bb3384e568b5c746bf4e502f91b32cecf676981c36443039e1b747e62fc48ef"
+  version "0.4.1,202611300311"
+  sha256 "5974fffc3266d02b562ecc76a9732484761036977f54197615ffdfe3150da4f0"
 
   url "https://github.com/zacaronii/homebrew-amatsubame/releases/download/dev/Hiku-#{version.csv.first}-#{version.csv.second}.zip"
   name "Hiku (Dev)"
